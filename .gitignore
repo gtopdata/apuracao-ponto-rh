@@ -1,2 +1,7 @@
 .venv
 .env
+data/
+__pycache__/
+build/
+dist/
+*.spec
